@@ -108,4 +108,4 @@ Tabela `produtos`, criada automaticamente:
 
 ---
 
-Feito com ☕ e PHP por <Enzo Sano>.
+Feito com ☕ e PHP por Enzo Sano.
